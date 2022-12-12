@@ -96,7 +96,9 @@ The player has to jump on the platform / wall, so the guard will not kill him.
 # Photosensitive guard
 Creature which looks like an animal. 
 Kills the player, if the flashlight is turned on. Doesn’t matter where the player is, gouar will catch him.
-Light
+
+
+# Light
 Torch/ flashlight
 Q - turn on/of. Cave is mostly a dark place without a light source so the player will have to use it almost the whole time during the game.
 Turning on light in the cave
@@ -104,39 +106,38 @@ The Player can turn the light on for x second to see the whole level, then the c
 
 Player can turn the light on if she/he has already collected three or more collectible items.
 Can be used to avoid enemies. 
-	Dispersing light
+	
+# Dispersing light
 The player can direct the flashlight on the magical stalactite which is going to disperse the light or change its direction.
-
 The light can illuminate a kind of photosensitive button which will unlock the door.
  
-I enjoy that mechanic but it will be very difficult to create.
-The rest
-Collectible items
+## The rest
+# Collectible items
 Will be hidden in the cave. Collectible items must be placed where the player can return to. 
-Distracting Enemies -throwing stones/ sticks
+
+# Distracting Enemies -throwing stones/ sticks
 The player can grab a little stone and throw it to distract the enemy e.g. which is lurking next to the entrance. 
 
-Escape
+# Escape
 Marcel must find a way out of the cave. The Guard follows him.
 
 The Player cannot return to previous level, Marcel will be catched by the main boss. 
 If the player spends too much time trying to complete the level, the Guard will find him.
 
-Difficulty
+## Difficulty
 Level of difficulty can be controlled by the time Guard needs to find the player. 
 Difficulty level cannot be changed during the game. There will be 3 difficulty levels: easy, medium and hard. 
-Tech
-Single player
-Platformer 2.5D/ 3D
-Engine
-Unreal Engine 5
-Currently I am using 5.0.2 version
+
+
+###  Tech
+* Single player
+* Platformer 2.5D/ 3D
+* Engine
+* Unreal Engine 5
+* Currently I am using 5.0.2 version
 
 Project type: Blueprint, cpp files can be added later
 Version control system - [Github](https://github.com/)
 Private repository:  [Old World](https://github.com/zielonoludek/OldWorld)
 
 Owner:  [Martyna](https://github.com/zielonoludek)
-Collaborators - owner decides who has access to the repository: 
-
-UI / UX (?)
