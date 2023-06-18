@@ -157,8 +157,9 @@ Difficulty level cannot be changed during the game. There will be 3 difficulty l
 * Unreal Engine 5
 * Currently I am using 5.0.2 version
 
-Project type: Blueprint, cpp files can be added later
-Version control system - [Github](https://github.com/)
-Private repository:  [Old World](https://github.com/zielonoludek/OldWorld)
+Project type: Blueprint, cpp files can be added later.
+Version control system - [Github](https://github.com/).
+Repository:  [Old World](https://github.com/zielonoludek/OldWorld)
+
 
 Owner:  [Martyna](https://github.com/zielonoludek)
